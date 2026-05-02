@@ -1,0 +1,121 @@
+invoice_id,sale_date,sale_time,item,category,quantity,unit_price,payment_method,city
+INV001,2026-04-01,09:15:00,Rice 5kg,Staples,2,420.00,UPI,Delhi
+INV002,2026-04-01,10:05:00,Milk 1L,Dairy,4,64.00,Cash,Delhi
+INV003,2026-04-01,11:20:00,Bread,Bakery,3,45.00,Card,Mumbai
+INV004,2026-04-01,12:35:00,Eggs 12pc,Dairy,2,96.00,UPI,Pune
+INV005,2026-04-01,14:10:00,Tea Powder,Beverages,1,180.00,Card,Chennai
+INV006,2026-04-01,17:45:00,Tomato 1kg,Vegetables,5,38.00,UPI,Delhi
+INV007,2026-04-02,08:55:00,Potato 1kg,Vegetables,6,32.00,Cash,Mumbai
+INV008,2026-04-02,09:40:00,Sugar 1kg,Staples,3,52.00,UPI,Pune
+INV009,2026-04-02,10:25:00,Coffee,Beverages,2,240.00,Card,Chennai
+INV010,2026-04-02,12:05:00,Soap,Personal Care,4,48.00,Cash,Delhi
+INV011,2026-04-02,16:30:00,Shampoo,Personal Care,1,165.00,UPI,Mumbai
+INV012,2026-04-02,19:15:00,Chicken 1kg,Meat,2,260.00,Card,Pune
+INV013,2026-04-03,09:10:00,Rice 5kg,Staples,1,420.00,Cash,Chennai
+INV014,2026-04-03,10:50:00,Milk 1L,Dairy,5,64.00,UPI,Delhi
+INV015,2026-04-03,12:25:00,Biscuits,Snacks,6,30.00,Card,Mumbai
+INV016,2026-04-03,13:55:00,Apple 1kg,Fruits,3,150.00,UPI,Pune
+INV017,2026-04-03,15:05:00,Banana 1kg,Fruits,4,60.00,Cash,Chennai
+INV018,2026-04-03,18:40:00,Detergent,Home Care,2,210.00,Card,Delhi
+INV019,2026-04-04,08:30:00,Oil 1L,Staples,2,155.00,UPI,Mumbai
+INV020,2026-04-04,09:50:00,Noodles,Snacks,8,18.00,Cash,Pune
+INV021,2026-04-04,11:05:00,Curd,Dairy,4,42.00,UPI,Chennai
+INV022,2026-04-04,13:30:00,Juice,Beverages,3,95.00,Card,Delhi
+INV023,2026-04-04,16:20:00,Onion 1kg,Vegetables,6,36.00,UPI,Mumbai
+INV024,2026-04-04,20:10:00,Fish 1kg,Meat,1,320.00,Card,Pune
+INV025,2026-04-05,09:35:00,Rice 5kg,Staples,2,420.00,Cash,Chennai
+INV026,2026-04-05,10:15:00,Milk 1L,Dairy,3,64.00,UPI,Delhi
+INV027,2026-04-05,11:40:00,Bread,Bakery,4,45.00,Card,Mumbai
+INV028,2026-04-05,12:50:00,Paneer,Dairy,2,130.00,UPI,Pune
+INV029,2026-04-05,15:45:00,Chips,Snacks,7,25.00,Cash,Chennai
+INV030,2026-04-05,18:25:00,Toothpaste,Personal Care,3,85.00,Card,Delhi
+INV031,2026-04-06,08:45:00,Wheat Flour,Staples,2,310.00,UPI,Mumbai
+INV032,2026-04-06,09:25:00,Tomato 1kg,Vegetables,4,38.00,Cash,Pune
+INV033,2026-04-06,10:40:00,Coffee,Beverages,1,240.00,UPI,Chennai
+INV034,2026-04-06,12:15:00,Eggs 12pc,Dairy,3,96.00,Card,Delhi
+INV035,2026-04-06,17:05:00,Soap,Personal Care,5,48.00,UPI,Mumbai
+INV036,2026-04-06,19:35:00,Chicken 1kg,Meat,1,260.00,Cash,Pune
+INV037,2026-04-07,09:05:00,Sugar 1kg,Staples,4,52.00,UPI,Chennai
+INV038,2026-04-07,10:30:00,Milk 1L,Dairy,6,64.00,Cash,Delhi
+INV039,2026-04-07,11:55:00,Biscuits,Snacks,5,30.00,Card,Mumbai
+INV040,2026-04-07,13:20:00,Apple 1kg,Fruits,2,150.00,UPI,Pune
+INV041,2026-04-07,16:15:00,Detergent,Home Care,1,210.00,Card,Chennai
+INV042,2026-04-07,20:00:00,Fish 1kg,Meat,2,320.00,UPI,Delhi
+INV043,2026-04-08,08:50:00,Rice 5kg,Staples,1,420.00,Cash,Mumbai
+INV044,2026-04-08,09:45:00,Banana 1kg,Fruits,5,60.00,UPI,Pune
+INV045,2026-04-08,11:10:00,Tea Powder,Beverages,2,180.00,Card,Chennai
+INV046,2026-04-08,12:45:00,Curd,Dairy,3,42.00,UPI,Delhi
+INV047,2026-04-08,15:30:00,Onion 1kg,Vegetables,7,36.00,Cash,Mumbai
+INV048,2026-04-08,18:55:00,Shampoo,Personal Care,2,165.00,Card,Pune
+INV049,2026-04-09,09:25:00,Oil 1L,Staples,3,155.00,UPI,Chennai
+INV050,2026-04-09,10:20:00,Noodles,Snacks,10,18.00,Cash,Delhi
+INV051,2026-04-09,11:35:00,Bread,Bakery,2,45.00,UPI,Mumbai
+INV052,2026-04-09,13:05:00,Paneer,Dairy,1,130.00,Card,Pune
+INV053,2026-04-09,16:40:00,Juice,Beverages,4,95.00,UPI,Chennai
+INV054,2026-04-09,19:20:00,Toothpaste,Personal Care,2,85.00,Cash,Delhi
+INV055,2026-04-10,08:40:00,Wheat Flour,Staples,1,310.00,UPI,Mumbai
+INV056,2026-04-10,09:55:00,Milk 1L,Dairy,5,64.00,Card,Pune
+INV057,2026-04-10,11:25:00,Potato 1kg,Vegetables,8,32.00,Cash,Chennai
+INV058,2026-04-10,12:10:00,Coffee,Beverages,2,240.00,UPI,Delhi
+INV059,2026-04-10,15:50:00,Chips,Snacks,6,25.00,Card,Mumbai
+INV060,2026-04-10,18:30:00,Chicken 1kg,Meat,2,260.00,UPI,Pune
+INV061,2026-04-11,09:00:00,Rice 5kg,Staples,2,420.00,Cash,Chennai
+INV062,2026-04-11,10:15:00,Milk 1L,Dairy,4,64.00,UPI,Delhi
+INV063,2026-04-11,11:30:00,Bread,Bakery,3,45.00,Card,Mumbai
+INV064,2026-04-11,12:45:00,Eggs 12pc,Dairy,2,96.00,UPI,Pune
+INV065,2026-04-11,14:00:00,Tea Powder,Beverages,1,180.00,Card,Chennai
+INV066,2026-04-11,17:15:00,Tomato 1kg,Vegetables,5,38.00,UPI,Delhi
+INV067,2026-04-12,08:30:00,Potato 1kg,Vegetables,6,32.00,Cash,Mumbai
+INV068,2026-04-12,09:45:00,Sugar 1kg,Staples,3,52.00,UPI,Pune
+INV069,2026-04-12,10:50:00,Coffee,Beverages,2,240.00,Card,Chennai
+INV070,2026-04-12,12:20:00,Soap,Personal Care,4,48.00,Cash,Delhi
+INV071,2026-04-12,16:10:00,Shampoo,Personal Care,1,165.00,UPI,Mumbai
+INV072,2026-04-12,19:40:00,Chicken 1kg,Meat,2,260.00,Card,Pune
+INV073,2026-04-13,09:15:00,Rice 5kg,Staples,1,420.00,Cash,Chennai
+INV074,2026-04-13,10:35:00,Milk 1L,Dairy,5,64.00,UPI,Delhi
+INV075,2026-04-13,12:05:00,Biscuits,Snacks,6,30.00,Card,Mumbai
+INV076,2026-04-13,13:25:00,Apple 1kg,Fruits,3,150.00,UPI,Pune
+INV077,2026-04-13,15:35:00,Banana 1kg,Fruits,4,60.00,Cash,Chennai
+INV078,2026-04-13,18:15:00,Detergent,Home Care,2,210.00,Card,Delhi
+INV079,2026-04-14,08:20:00,Oil 1L,Staples,2,155.00,UPI,Mumbai
+INV080,2026-04-14,09:35:00,Noodles,Snacks,8,18.00,Cash,Pune
+INV081,2026-04-14,11:00:00,Curd,Dairy,4,42.00,UPI,Chennai
+INV082,2026-04-14,13:40:00,Juice,Beverages,3,95.00,Card,Delhi
+INV083,2026-04-14,16:55:00,Onion 1kg,Vegetables,6,36.00,UPI,Mumbai
+INV084,2026-04-14,20:20:00,Fish 1kg,Meat,1,320.00,Card,Pune
+INV085,2026-04-15,09:40:00,Rice 5kg,Staples,2,420.00,Cash,Chennai
+INV086,2026-04-15,10:25:00,Milk 1L,Dairy,3,64.00,UPI,Delhi
+INV087,2026-04-15,11:50:00,Bread,Bakery,4,45.00,Card,Mumbai
+INV088,2026-04-15,12:55:00,Paneer,Dairy,2,130.00,UPI,Pune
+INV089,2026-04-15,15:20:00,Chips,Snacks,7,25.00,Cash,Chennai
+INV090,2026-04-15,18:45:00,Toothpaste,Personal Care,3,85.00,Card,Delhi
+INV091,2026-04-16,08:35:00,Wheat Flour,Staples,2,310.00,UPI,Mumbai
+INV092,2026-04-16,09:30:00,Tomato 1kg,Vegetables,4,38.00,Cash,Pune
+INV093,2026-04-16,10:55:00,Coffee,Beverages,1,240.00,UPI,Chennai
+INV094,2026-04-16,12:30:00,Eggs 12pc,Dairy,3,96.00,Card,Delhi
+INV095,2026-04-16,17:10:00,Soap,Personal Care,5,48.00,UPI,Mumbai
+INV096,2026-04-16,19:55:00,Chicken 1kg,Meat,1,260.00,Cash,Pune
+INV097,2026-04-17,09:10:00,Sugar 1kg,Staples,4,52.00,UPI,Chennai
+INV098,2026-04-17,10:45:00,Milk 1L,Dairy,6,64.00,Cash,Delhi
+INV099,2026-04-17,11:35:00,Biscuits,Snacks,5,30.00,Card,Mumbai
+INV100,2026-04-17,13:15:00,Apple 1kg,Fruits,2,150.00,UPI,Pune
+INV101,2026-04-17,16:25:00,Detergent,Home Care,1,210.00,Card,Chennai
+INV102,2026-04-17,20:05:00,Fish 1kg,Meat,2,320.00,UPI,Delhi
+INV103,2026-04-18,08:55:00,Rice 5kg,Staples,1,420.00,Cash,Mumbai
+INV104,2026-04-18,09:20:00,Banana 1kg,Fruits,5,60.00,UPI,Pune
+INV105,2026-04-18,11:15:00,Tea Powder,Beverages,2,180.00,Card,Chennai
+INV106,2026-04-18,12:40:00,Curd,Dairy,3,42.00,UPI,Delhi
+INV107,2026-04-18,15:15:00,Onion 1kg,Vegetables,7,36.00,Cash,Mumbai
+INV108,2026-04-18,18:35:00,Shampoo,Personal Care,2,165.00,Card,Pune
+INV109,2026-04-19,09:30:00,Oil 1L,Staples,3,155.00,UPI,Chennai
+INV110,2026-04-19,10:10:00,Noodles,Snacks,10,18.00,Cash,Delhi
+INV111,2026-04-19,11:45:00,Bread,Bakery,2,45.00,UPI,Mumbai
+INV112,2026-04-19,13:10:00,Paneer,Dairy,1,130.00,Card,Pune
+INV113,2026-04-19,16:35:00,Juice,Beverages,4,95.00,UPI,Chennai
+INV114,2026-04-19,19:25:00,Toothpaste,Personal Care,2,85.00,Cash,Delhi
+INV115,2026-04-20,08:25:00,Wheat Flour,Staples,1,310.00,UPI,Mumbai
+INV116,2026-04-20,09:50:00,Milk 1L,Dairy,5,64.00,Card,Pune
+INV117,2026-04-20,11:20:00,Potato 1kg,Vegetables,8,32.00,Cash,Chennai
+INV118,2026-04-20,12:25:00,Coffee,Beverages,2,240.00,UPI,Delhi
+INV119,2026-04-20,15:45:00,Chips,Snacks,6,25.00,Card,Mumbai
+INV120,2026-04-20,18:50:00,Chicken 1kg,Meat,2,260.00,UPI,Pune
